@@ -2,7 +2,7 @@
 
 A full-stack **Personal Expense Tracker** built with **React + Vite + Recharts** (frontend), **Python + Flask + Flask-SQLAlchemy** (backend), and **MySQL 8.4** (database).
 
-- **Author**: KuruvaKumar ([GitHub](https://github.com/KuruvaKumar))
+- **Author**: KuruvaKumar ([GitHub - Surendra571](https://github.com/Surendra571))
 - **Original Assignment Repo**: https://github.com/raj454raj/ongrid-hiring-assignment
 
 ---
